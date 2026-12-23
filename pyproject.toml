@@ -14,7 +14,6 @@ dependencies = [
     "scipy",
     "scikit-image",
     "python-dateutil",
-    "mediapipe",
     "svglib",
     "fvcore",
     "yapf",
